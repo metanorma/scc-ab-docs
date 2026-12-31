@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<metanorma xmlns="https://www.metanorma.org/ns/standoc" type="semantic" version="3.4.8" schema-version="v2.1.6" flavor="iso">
+<metanorma xmlns="https://www.metanorma.org/ns/standoc" type="semantic" version="3.5.54" schema-version="v2.3.0" flavor="iso">
 <bibdata type="standard">
 <title language="en" type="main">Requirements &amp; Guidance — Accreditation of Standards Development Organizations</title>
 
@@ -12,7 +12,7 @@
 <title language="fr" type="title-intro">Exigences et lignes directrices</title>
 
 <title language="fr" type="title-main">Accréditation des organismes d’élaboration de normes</title>
-<docidentifier type="ISO" primary="true">ISO :2019</docidentifier><docidentifier type="iso-reference">ISO :2019(E)</docidentifier><docidentifier type="URN">urn:iso:std:iso::stage-60.60:en</docidentifier><docidentifier type="iso-undated">ISO </docidentifier><docidentifier type="iso-with-lang">ISO :2019(en)</docidentifier><date type="2019-06-13"/><contributor><role type="author"/><organization>
+<docidentifier type="ISO" primary="true">ISO :2019</docidentifier><docidentifier type="iso-reference">ISO :2019(E)</docidentifier><docidentifier type="URN">urn:iso:std:iso:en</docidentifier><docidentifier type="iso-undated">ISO </docidentifier><docidentifier type="iso-with-lang">ISO :2019(en)</docidentifier><date type="2019-06-13"/><contributor><role type="author"/><organization>
 <name>International Organization for Standardization</name>
 <abbreviation>ISO</abbreviation></organization></contributor><contributor><role type="authorizer"><description>Agency</description></role><organization>
 <name>International Organization for Standardization</name>
@@ -25,18 +25,26 @@
 <abbreviation>ISO</abbreviation></organization></contributor><edition>4</edition><language>en</language><script>Latn</script><status><stage abbreviation="IS">60</stage><substage>60</substage></status><copyright><from>2019</from><owner><organization>
 <name>International Organization for Standardization</name>
 <abbreviation>ISO</abbreviation></organization></owner></copyright><ext><doctype>international-standard</doctype><flavor>iso</flavor><structuredidentifier><project-number>ISO </project-number></structuredidentifier><stagename abbreviation="IS">International Standard</stagename></ext></bibdata><metanorma-extension><semantic-metadata><stage-published>true</stage-published></semantic-metadata>
-<presentation-metadata><document-scheme>2013</document-scheme><toc-heading-levels>2</toc-heading-levels><html-toc-heading-levels>2</html-toc-heading-levels><doc-toc-heading-levels>3</doc-toc-heading-levels><pdf-toc-heading-levels>3</pdf-toc-heading-levels></presentation-metadata></metanorma-extension>
+<presentation-metadata><document-scheme>2013</document-scheme><output-extensions>xml,html,doc,pdf,rxl</output-extensions><toc-heading-levels>2</toc-heading-levels><html-toc-heading-levels>2</html-toc-heading-levels><doc-toc-heading-levels>3</doc-toc-heading-levels><pdf-toc-heading-levels>3</pdf-toc-heading-levels></presentation-metadata></metanorma-extension>
 <boilerplate><copyright-statement>
 
-<clause id="_aa705764-de78-2c83-46a4-9e648d4472ef" anchor="boilerplate-copyright-default" inline-header="false" obligation="normative">
+<clause id="_71535f85-8656-c813-28c6-1cf8f24da830" anchor="boilerplate-copyright-default" inline-header="false" obligation="normative">
 <title id="_129fe8d3-7b32-3da5-a270-59bb0ef8173e">COPYRIGHT PROTECTED DOCUMENT</title>
 <p id="_bd17e37d-7be9-266b-bfab-a8520b16f3bb" anchor="boilerplate-year">© <span class="std_publisher">ISO </span><span class="date">2019</span></p>
 
-<p id="_dcd0efd0-9c2b-bcfd-6dcd-ce36b8143916" anchor="boilerplate-message">All rights reserved. Unless otherwise specified, or required in the context of its implementation, no part of this publication may be reproduced or utilized otherwise in any form or by any means, electronic or mechanical, including photocopying, or posting on the internet or an intranet, without prior written permission. Permission can be requested from either ISO at the address below or ISO’s member body in the country of the requester.</p>
+<p id="_23944417-305f-cfcd-5d8a-78dbfdf64407" anchor="boilerplate-message">All rights reserved.</p>
 
-<p id="_9b279b29-6760-9714-7fb3-2ca2038acedf" anchor="boilerplate-address" align="left">ISO copyright office<br/> CP 401 • Ch. de Blandonnet 8<br/> CH-1214 Vernier, Geneva<br/> Phone: +41 22 749 01 11<br/> Email:  <link target="mailto:copyright@iso.org"/><br/> Website: www.iso.org</p>
+<p id="_9345ac49-34f8-3c0f-47ca-25a4594208d1">This ISO publication is protected by copyright and is owned by ISO and/or its licensors.</p>
 
-<p id="_93a0bcfe-1edb-b952-e8f5-db8ed91f8e23" anchor="boilerplate-place">Published in Switzerland</p>
+<p id="_97c50fee-42a1-bd52-1761-332644a55d23">The content of this ISO publication is provided under licence, not sold. Use is subject to the applicable licence terms issued by ISO, an ISO member body, or an authorized third-party distributor.</p>
+
+<p id="_f7aa485c-c987-5709-de65-003ea4bafe7f">Except as required for implementation or expressly permitted by a separate licence, no part of this ISO publication may be reproduced, distributed, modified, used, or made available in any form or by any means – electronic or mechanical, including photocopying, scanning, recording, or posting on internal or external digital platforms.</p>
+
+<p id="_2ded9ffb-141f-e240-14c8-d0e1d1b5938c">Any use beyond the scope of the granted rights is prohibited and may result in legal action.</p>
+
+<p id="_95e001e2-5486-e9a3-261e-66531c02dd04" anchor="boilerplate-address" align="left">ISO copyright office<br/> CP 401 • Ch. de Blandonnet 8<br/> CH-1214 Vernier, Geneva<br/> Phone: +41 22 749 01 11<br/> Email:  <link target="mailto:copyright@iso.org"/><br/> Website: www.iso.org</p>
+
+<p id="_2118c069-f8a6-8326-a48f-011fa2d670d5" anchor="boilerplate-place">Published in Switzerland</p>
 </clause>
 </copyright-statement>
 </boilerplate><preface><introduction id="_94050038-8849-bf30-9ccd-30a75baa5786" obligation="informative">
@@ -1451,13 +1459,13 @@ and/or withdrawn.<note id="_22e7fec5-f5ee-ea85-6acc-29687a5ed3a5"><p id="_5acbef
 </clause>
 </clause>
 </clause>
-</sections><bibliography><references id="_671944f4-ad4b-fd48-300e-2181c2e0aa75" normative="true" obligation="informative">
+</sections><bibliography><references id="_471f233a-73fc-1767-6e55-e4457ce12787" normative="true" obligation="informative">
 <title id="_461cd77a-5cfe-f57e-70ab-04e5c4142c2b">Normative references</title><p id="_02b1c060-f2f9-4bc4-035d-e49887f749e3">The following documents are referred to in the text in such a way that some or all of their content constitutes requirements of this document. For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments) applies.</p>
 <bibitem anchor="csd_pov" id="_8f06fce9-fafc-b601-cb47-c45bf27b5408"><formattedref format="application/x-isodoc+xml">Canadian Standards Development — Program Overview (CSD — POV)</formattedref><docidentifier>CSD — POV</docidentifier><language>en</language><script>Latn</script></bibitem>
 <bibitem anchor="ICS_2015" id="_a1105d36-89cf-86fa-20a1-98729217946d"><formattedref format="application/x-isodoc+xml">International Classification for Standards, 2015</formattedref><docidentifier>ICS_2015</docidentifier><docnumber>2015</docnumber><language>en</language><script>Latn</script></bibitem>
 <bibitem anchor="codes" id="_7f26753b-3827-790d-d359-8e1a3f98c0a4"><formattedref format="application/x-isodoc+xml">International harmonized stage codes</formattedref><docidentifier>codes</docidentifier><language>en</language><script>Latn</script></bibitem>
-<bibitem id="_c75d358e-ff49-079e-12d6-b1952c2d57ce" type="standard" schema-version="v1.5.6" anchor="ISO_8601_2004">
-  <fetched>2026-07-12</fetched>
+<bibitem id="_b1eeeb99-e25e-ac1a-3b50-dfdd7da930be" type="standard" schema-version="v1.5.6" anchor="ISO_8601_2004">
+  <fetched>2026-12-31</fetched>
   
 <title language="en" script="Latn" type="title-intro">Data elements and interchange formats</title>
 
@@ -1486,6 +1494,7 @@ and/or withdrawn.<note id="_22e7fec5-f5ee-ea85-6acc-29687a5ed3a5"><p id="_5acbef
   <uri type="obp">https://www.iso.org/obp/ui/en/#!iso:std:40874:en</uri>
   <uri type="rss">https://www.iso.org/contents/data/standard/04/08/40874.detail.rss</uri>
   <docidentifier type="ISO" primary="true">ISO 8601:2004</docidentifier>
+  <docidentifier type="iso-undated">ISO 8601</docidentifier>
   <docidentifier type="iso-reference">ISO 8601:2004(E)</docidentifier>
   <docidentifier type="URN">urn:iso:std:iso:8601:stage-95.99</docidentifier>
   <docnumber>8601</docnumber>
@@ -1571,8 +1580,8 @@ and/or withdrawn.<note id="_22e7fec5-f5ee-ea85-6acc-29687a5ed3a5"><p id="_5acbef
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_607b5b96-6b32-d8fd-6b78-69d2b71c9ee4" type="standard" schema-version="v1.5.6" anchor="ISO_80000-1_2009">
-  <fetched>2026-07-12</fetched>
+<bibitem id="_b4d47cdd-c63b-1f50-3fe6-cb817d63126f" type="standard" schema-version="v1.5.6" anchor="ISO_80000-1_2009">
+  <fetched>2026-12-31</fetched>
   
 <title language="en" script="Latn" type="title-main">Quantities and units</title>
 
@@ -1595,6 +1604,7 @@ and/or withdrawn.<note id="_22e7fec5-f5ee-ea85-6acc-29687a5ed3a5"><p id="_5acbef
   <uri type="obp">https://www.iso.org/obp/ui/en/#!iso:std:30669:en</uri>
   <uri type="rss">https://www.iso.org/contents/data/standard/03/06/30669.detail.rss</uri>
   <docidentifier type="ISO" primary="true">ISO 80000-1:2009</docidentifier>
+  <docidentifier type="iso-undated">ISO 80000-1</docidentifier>
   <docidentifier type="iso-reference">ISO 80000-1:2009(E)</docidentifier>
   <docidentifier type="URN">urn:iso:std:iso:80000:-1:stage-95.99</docidentifier>
   <docnumber>80000</docnumber>
@@ -1718,8 +1728,8 @@ and/or withdrawn.<note id="_22e7fec5-f5ee-ea85-6acc-29687a5ed3a5"><p id="_5acbef
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_ebf5fd3b-5084-89e1-5d4f-4018b268910b" type="standard" schema-version="v1.5.6" anchor="ISO_IEC_Guide_21-1_2005">
-  <fetched>2026-07-12</fetched>
+<bibitem id="_439858b4-8df7-9f82-4b1f-581e422c75f2" type="standard" schema-version="v1.5.6" anchor="ISO_IEC_Guide_21-1_2005">
+  <fetched>2026-12-31</fetched>
   
 <title language="en" script="Latn" type="title-main">Regional or national adoption of International Standards and other International Deliverables</title>
 
@@ -1742,6 +1752,7 @@ and/or withdrawn.<note id="_22e7fec5-f5ee-ea85-6acc-29687a5ed3a5"><p id="_5acbef
   <uri type="obp">https://www.iso.org/obp/ui/en/#!iso:std:39799:en</uri>
   <uri type="rss">https://www.iso.org/contents/data/standard/03/97/39799.detail.rss</uri>
   <docidentifier type="ISO" primary="true">ISO/IEC Guide 21-1:2005</docidentifier>
+  <docidentifier type="iso-undated">ISO/IEC Guide 21-1</docidentifier>
   <docidentifier type="iso-reference">ISO/IEC Guide 21-1:2005(E)</docidentifier>
   <docidentifier type="URN">urn:iso:std:iso-iec:guide:21:-1:stage-90.93</docidentifier>
   <docnumber>21</docnumber>
@@ -1818,8 +1829,8 @@ and/or withdrawn.<note id="_22e7fec5-f5ee-ea85-6acc-29687a5ed3a5"><p id="_5acbef
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_69df09c0-953a-8030-2ce7-3008d92f9a6e" type="standard" schema-version="v1.5.6" anchor="ISO_IEC_Guide_21-2_2005">
-  <fetched>2026-07-12</fetched>
+<bibitem id="_8570e188-bc4c-136b-6c0e-5b2e3e86edb4" type="standard" schema-version="v1.5.6" anchor="ISO_IEC_Guide_21-2_2005">
+  <fetched>2026-12-31</fetched>
   
 <title language="en" script="Latn" type="title-main">Regional or national adoption of International Standards and other International Deliverables</title>
 
@@ -1842,6 +1853,7 @@ and/or withdrawn.<note id="_22e7fec5-f5ee-ea85-6acc-29687a5ed3a5"><p id="_5acbef
   <uri type="obp">https://www.iso.org/obp/ui/en/#!iso:std:39800:en</uri>
   <uri type="rss">https://www.iso.org/contents/data/standard/03/98/39800.detail.rss</uri>
   <docidentifier type="ISO" primary="true">ISO/IEC Guide 21-2:2005</docidentifier>
+  <docidentifier type="iso-undated">ISO/IEC Guide 21-2</docidentifier>
   <docidentifier type="iso-reference">ISO/IEC Guide 21-2:2005(E)</docidentifier>
   <docidentifier type="URN">urn:iso:std:iso-iec:guide:21:-2:stage-90.93</docidentifier>
   <docnumber>21</docnumber>
@@ -1918,8 +1930,8 @@ and/or withdrawn.<note id="_22e7fec5-f5ee-ea85-6acc-29687a5ed3a5"><p id="_5acbef
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_7db657db-8138-6e14-1bb5-4932d08df80d" type="standard" schema-version="v1.5.6" anchor="ISO_IEC_Guide_59_1994">
-  <fetched>2026-07-12</fetched>
+<bibitem id="_a9626c8f-3a6e-da24-356b-3d52fe1aecab" type="standard" schema-version="v1.5.6" anchor="ISO_IEC_Guide_59_1994">
+  <fetched>2026-12-31</fetched>
   
 <title language="en" script="Latn" type="title-main">Code of good practice for standardization</title>
 
@@ -1936,6 +1948,7 @@ and/or withdrawn.<note id="_22e7fec5-f5ee-ea85-6acc-29687a5ed3a5"><p id="_5acbef
   <uri type="obp">https://www.iso.org/obp/ui/en/#!iso:std:23390:en</uri>
   <uri type="rss">https://www.iso.org/contents/data/standard/02/33/23390.detail.rss</uri>
   <docidentifier type="ISO" primary="true">ISO/IEC Guide 59:1994</docidentifier>
+  <docidentifier type="iso-undated">ISO/IEC Guide 59</docidentifier>
   <docidentifier type="iso-reference">ISO/IEC Guide 59:1994(E)</docidentifier>
   <docidentifier type="URN">urn:iso:std:iso-iec:guide:59:stage-95.99</docidentifier>
   <docnumber>59</docnumber>
